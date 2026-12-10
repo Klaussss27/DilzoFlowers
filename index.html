@@ -9,15 +9,14 @@
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:radial-gradient(ellipse at 50% 48%, #493445 0%, #211a2d 42%, #100e1a 100%);color:#f8f5f2;overflow:hidden;font-family:Arial,sans-serif}body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 18%,#efd5dcaa 50%,transparent 100%),radial-gradient(1px 1px at 72% 14%,#fff9 50%,transparent 100%),radial-gradient(2px 2px at 84% 38%,#eac7d499 50%,transparent 100%),radial-gradient(1px 1px at 25% 63%,#fff8 50%,transparent 100%);background-size:380px 340px;opacity:.65}canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}.top{position:fixed;top:max(28px,env(safe-area-inset-top));left:clamp(24px,5vw,70px);pointer-events:none}.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#b8aaa8}.top h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(30px,5vw,52px);letter-spacing:-.04em;margin:10px 0 0}.bottom{position:fixed;bottom:max(28px,env(safe-area-inset-bottom));left:clamp(24px,5vw,70px);right:clamp(24px,5vw,70px);display:flex;align-items:end;justify-content:space-between;gap:15px;pointer-events:none}.hint{color:#c7bbb9;font-size:13px;line-height:1.6}.hint strong{display:block;color:#f8f5f2;font-weight:400;font-size:14px}.controls{display:flex;gap:8px;pointer-events:auto}.controls button{border:1px solid #5b5051;background:#171416cc;color:#fff;border-radius:99px;min-width:44px;height:44px;padding:0 16px;font-size:14px;cursor:pointer}.controls button:hover,.controls button:focus-visible{background:#473438;outline:2px solid #eac9cb;outline-offset:2px}.credit{position:fixed;right:clamp(24px,5vw,70px);top:max(32px,env(safe-area-inset-top));color:#9e9090;font-size:12px;text-decoration:none}.credit:hover{color:white}@media(max-width:600px){.top{top:max(24px,env(safe-area-inset-top))}.credit{top:auto;bottom:104px;right:24px}.bottom{align-items:end}.hint{max-width:170px}.controls button{padding:0 12px}.top h1{font-size:34px}}
 
 .garden{position:fixed;right:clamp(20px,4vw,60px);top:50%;transform:translateY(-50%);width:190px;padding:18px;border:1px solid #534449;border-radius:20px;background:#181416e8;box-shadow:0 12px 50px #0008}.garden h2{font:400 20px Georgia,serif;margin:0 0 5px}.garden p{color:#c7bbb9;font-size:12px;line-height:1.4;margin:0 0 16px}.label{display:block;color:#d2c2c2;font-size:12px;margin:14px 0 8px}.swatches{display:flex;gap:8px;align-items:center}.swatch{width:32px;height:32px;border-radius:50%;border:2px solid transparent;background:var(--swatch);cursor:pointer}.swatch[aria-pressed=true]{border-color:white;box-shadow:0 0 0 2px #a88}.garden select,.garden .water{width:100%;height:42px;border:1px solid #625254;border-radius:10px;background:#292124;color:#fff;padding:0 10px;font-size:14px}.garden .water{margin-top:14px;background:#e8c1c4;color:#29181d;border:0;font-weight:bold;cursor:pointer}.garden .water:active{transform:scale(.97)}.status{min-height:18px;margin:8px 0 0!important;color:#e8c1c4!important}.rain{position:fixed;inset:0;pointer-events:none;overflow:hidden}.drop{position:absolute;top:-20px;width:3px;height:18px;border-radius:8px;background:linear-gradient(transparent,#b6e4ff);animation:fall 1.15s ease-in forwards}@keyframes fall{to{transform:translate(-45px,80vh);opacity:0}}.credit{top:auto;bottom:15px;right:20px;font-size:11px}@media(max-width:600px){.top h1{font-size:29px}.garden{top:auto;bottom:max(86px,calc(env(safe-area-inset-bottom) + 72px));left:16px;right:16px;transform:none;width:auto;padding:12px 14px;display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.garden h2{font-size:17px;grid-column:1/-1}.garden p{display:none}.garden .label{margin:8px 0 5px}.garden .water{margin-top:8px;height:38px}.garden select{height:38px}.garden .status{display:block;position:absolute;right:14px;top:11px;font-size:11px;max-width:45%;text-align:right;margin:0!important}.swatch{width:30px;height:30px}.bottom{left:20px;right:20px;bottom:max(22px,env(safe-area-inset-bottom))}.hint{font-size:11px}.hint strong{font-size:12px}.credit{display:none}}
-.watering-can{position:fixed;z-index:5;left:calc(50% + 50px);top:24%;width:112px;height:96px;padding:0;border:0;background:transparent;touch-action:none;cursor:grab;filter:drop-shadow(0 6px 8px #0008)}.watering-can[hidden]{display:none}.watering-can:active{cursor:grabbing}.watering-can svg{width:100%;height:100%;transform:rotate(-18deg)}.watering-can:focus-visible{outline:2px solid white;outline-offset:3px;border-radius:12px}.water-drop{position:fixed;z-index:4;width:5px;height:13px;border-radius:50%;background:#aeeaff;pointer-events:none;animation:watering-fall .9s ease-in forwards}@keyframes watering-fall{to{transform:translate(-28px,150px);opacity:0}}@media(max-width:600px){.watering-can{width:90px;height:80px;top:24%;left:55%}}.watering-can canvas{position:static;display:block;width:100%;height:100%;touch-action:none}.modal-layer{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:22px;background:#100c19df;backdrop-filter:blur(14px)}.modal-layer[hidden]{display:none}.modal-card{width:min(100%,390px);padding:30px;border:1px solid #795f6b;border-radius:22px;background:linear-gradient(145deg,#332536,#1c1826);box-shadow:0 25px 80px #0009;color:#fff4f3}.modal-card h2{font:400 29px Georgia,serif;margin:0 0 12px}.modal-card p{color:#e6cdd5;line-height:1.55;font-size:16px;margin:0 0 20px}.modal-card label{display:block;color:#e6cdd5;font-size:14px;margin:0 0 8px}.modal-card input{width:100%;height:48px;padding:0 13px;border:1px solid #967b88;border-radius:10px;background:#1a1521;color:white;font-size:16px}.modal-card button{width:100%;height:46px;margin-top:14px;border:0;border-radius:10px;background:#e8c1c4;color:#29181d;font-size:16px;font-weight:bold;cursor:pointer}.modal-card .error{min-height:20px;margin:8px 0 0;font-size:13px;color:#ffb1b8}.garden{z-index:6}.drag-handle{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:-8px 0 0;padding:4px 0;border:0;background:transparent;color:#fff4f3;text-align:left;cursor:grab;touch-action:none;font:400 20px Georgia,serif}.drag-handle:active{cursor:grabbing}.drag-handle:focus-visible{outline:2px solid #e8c1c4;outline-offset:3px;border-radius:4px}.grip{color:#cdb6bd;font:20px Arial;letter-spacing:1px}.garden.dragged{right:auto!important;bottom:auto!important;transform:none!important}.garden.dragged:focus-within{z-index:8}@media(max-width:600px){.drag-handle{grid-column:1/-1;font-size:17px;margin:-5px 0 0;min-height:38px}.garden .status{position:static;grid-column:1/-1;max-width:none;text-align:left;min-height:0;margin:3px 0 0!important}}.garden{transition:transform .48s cubic-bezier(.22,1,.36,1),opacity .3s ease,visibility 0s linear 0s;will-change:transform,opacity}.garden.is-closed{transform:translate(120vw,-50%) !important;opacity:0;visibility:hidden;pointer-events:none;transition:transform .48s cubic-bezier(.22,1,.36,1),opacity .3s ease,visibility 0s linear .48s}.garden.dragged.is-closed{transform:translateX(120vw) !important}.drawer-toggle{position:fixed;z-index:9;right:0;top:50%;transform:translateY(-50%);width:48px;height:56px;display:grid;place-items:center;border:1px solid #806b77;border-right:0;border-radius:16px 0 0 16px;background:#302630ee;color:#f8e9e9;box-shadow:0 6px 24px #0007;cursor:pointer;transition:background .25s,box-shadow .25s}.drawer-toggle:hover,.drawer-toggle:focus-visible{background:#654753;outline:2px solid #f0ccd1;outline-offset:-3px}.drawer-toggle svg{width:24px;height:24px;transition:transform .45s cubic-bezier(.22,1,.36,1)}.drawer-toggle[aria-expanded=false] svg{transform:rotate(-90deg)}@media(max-width:600px){.garden.is-closed{transform:translateX(120vw) !important}.drawer-toggle{top:43%;width:44px;height:54px}}@media(prefers-reduced-motion:reduce){.garden,.garden.is-closed,.drawer-toggle svg{transition:none}}.maintenance-layer{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px;background:linear-gradient(180deg,rgba(24,16,24,.35),rgba(17,12,22,.58)),url("maintenance-background.jpg") center center / cover no-repeat}.maintenance-layer[hidden]{display:none}.maintenance-card{width:min(100%,480px);padding:clamp(28px,6vw,48px);border:1px solid #816a7b;border-radius:26px;background:#1f1826e8;box-shadow:0 24px 80px #0008;color:#faf3f4}.maintenance-label{display:block;color:#d9b5c5;text-transform:uppercase;letter-spacing:.18em;font-size:12px}.maintenance-card h1{font:400 clamp(32px,8vw,48px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:24px 0 18px}.maintenance-card p{color:#e5d5df;font-size:17px;line-height:1.6;margin:0 0 28px}.maintenance-card button{min-height:50px;width:100%;border:0;border-radius:12px;background:#e8c1c4;color:#29181d;font-size:16px;font-weight:600;cursor:pointer}.maintenance-card button:focus-visible{outline:2px solid white;outline-offset:4px}</style>
+.watering-can{position:fixed;z-index:5;left:calc(50% + 50px);top:24%;width:112px;height:96px;padding:0;border:0;background:transparent;touch-action:none;cursor:grab;filter:drop-shadow(0 6px 8px #0008)}.watering-can[hidden]{display:none}.watering-can:active{cursor:grabbing}.watering-can svg{width:100%;height:100%;transform:rotate(-18deg)}.watering-can:focus-visible{outline:2px solid white;outline-offset:3px;border-radius:12px}.water-drop{position:fixed;z-index:4;width:5px;height:13px;border-radius:50%;background:#aeeaff;pointer-events:none;animation:watering-fall .9s ease-in forwards}@keyframes watering-fall{to{transform:translate(-28px,150px);opacity:0}}@media(max-width:600px){.watering-can{width:90px;height:80px;top:24%;left:55%}}.watering-can canvas{position:static;display:block;width:100%;height:100%;touch-action:none}.modal-layer{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:22px;background:#100c19df;backdrop-filter:blur(14px)}.modal-layer[hidden]{display:none}.modal-card{width:min(100%,390px);padding:30px;border:1px solid #795f6b;border-radius:22px;background:linear-gradient(145deg,#332536,#1c1826);box-shadow:0 25px 80px #0009;color:#fff4f3}.modal-card h2{font:400 29px Georgia,serif;margin:0 0 12px}.modal-card p{color:#e6cdd5;line-height:1.55;font-size:16px;margin:0 0 20px}.modal-card label{display:block;color:#e6cdd5;font-size:14px;margin:0 0 8px}.modal-card input{width:100%;height:48px;padding:0 13px;border:1px solid #967b88;border-radius:10px;background:#1a1521;color:white;font-size:16px}.modal-card button{width:100%;height:46px;margin-top:14px;border:0;border-radius:10px;background:#e8c1c4;color:#29181d;font-size:16px;font-weight:bold;cursor:pointer}.modal-card .error{min-height:20px;margin:8px 0 0;font-size:13px;color:#ffb1b8}.garden{z-index:6}.drag-handle{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin:-8px 0 0;padding:4px 0;border:0;background:transparent;color:#fff4f3;text-align:left;cursor:grab;touch-action:none;font:400 20px Georgia,serif}.drag-handle:active{cursor:grabbing}.drag-handle:focus-visible{outline:2px solid #e8c1c4;outline-offset:3px;border-radius:4px}.grip{color:#cdb6bd;font:20px Arial;letter-spacing:1px}.garden.dragged{right:auto!important;bottom:auto!important;transform:none!important}.garden.dragged:focus-within{z-index:8}@media(max-width:600px){.drag-handle{grid-column:1/-1;font-size:17px;margin:-5px 0 0;min-height:38px}.garden .status{position:static;grid-column:1/-1;max-width:none;text-align:left;min-height:0;margin:3px 0 0!important}}.garden{transition:transform .48s cubic-bezier(.22,1,.36,1),opacity .3s ease,visibility 0s linear 0s;will-change:transform,opacity}.garden.is-closed{transform:translate(120vw,-50%) !important;opacity:0;visibility:hidden;pointer-events:none;transition:transform .48s cubic-bezier(.22,1,.36,1),opacity .3s ease,visibility 0s linear .48s}.garden.dragged.is-closed{transform:translateX(120vw) !important}.drawer-toggle{position:fixed;z-index:9;right:0;top:50%;transform:translateY(-50%);width:48px;height:56px;display:grid;place-items:center;border:1px solid #806b77;border-right:0;border-radius:16px 0 0 16px;background:#302630ee;color:#f8e9e9;box-shadow:0 6px 24px #0007;cursor:pointer;transition:background .25s,box-shadow .25s}.drawer-toggle:hover,.drawer-toggle:focus-visible{background:#654753;outline:2px solid #f0ccd1;outline-offset:-3px}.drawer-toggle svg{width:24px;height:24px;transition:transform .45s cubic-bezier(.22,1,.36,1)}.drawer-toggle[aria-expanded=false] svg{transform:rotate(-90deg)}@media(max-width:600px){.garden.is-closed{transform:translateX(120vw) !important}.drawer-toggle{top:43%;width:44px;height:54px}}@media(prefers-reduced-motion:reduce){.garden,.garden.is-closed,.drawer-toggle svg{transition:none}}.maintenance-layer{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px;background:linear-gradient(180deg,rgba(24,16,24,.35),rgba(17,12,22,.58)),url("maintenance-background.jpg") center center / cover no-repeat}.maintenance-layer[hidden]{display:none}.maintenance-card{width:min(100%,480px);padding:clamp(28px,6vw,48px);border:1px solid #816a7b;border-radius:26px;background:#1f1826e8;box-shadow:0 24px 80px #0008;color:#faf3f4}.maintenance-label{display:block;color:#d9b5c5;text-transform:uppercase;letter-spacing:.18em;font-size:12px}.maintenance-card h1{font:400 clamp(32px,8vw,48px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:24px 0 18px}.maintenance-card p{color:#e5d5df;font-size:17px;line-height:1.6;margin:0 0 28px}.maintenance-card button{min-height:50px;width:100%;border:0;border-radius:12px;background:#e8c1c4;color:#29181d;font-size:16px;font-weight:600;cursor:pointer}.maintenance-card button:focus-visible{outline:2px solid white;outline-offset:4px}.flower-switch{position:fixed;z-index:10;top:max(28px,env(safe-area-inset-top));right:clamp(24px,5vw,70px);display:flex;gap:4px;padding:4px;border:1px solid #806b77;border-radius:99px;background:#211a29e8}.flower-switch button{border:0;border-radius:99px;padding:10px 15px;background:transparent;color:#e6d5dc;cursor:pointer}.flower-switch button[aria-pressed="true"]{background:#e8c1c4;color:#29181d}@media(max-width:600px){.flower-switch{top:max(20px,env(safe-area-inset-top));right:16px}.flower-switch button{padding:9px 11px;font-size:12px}}</style>
 </head>
-<body><div id="maintenanceLayer" class="maintenance-layer" role="dialog" aria-modal="true" aria-labelledby="maintenanceTitle" aria-describedby="maintenanceText"><div class="maintenance-card"><span class="maintenance-label">Jajoooo</span><h1 id="maintenanceTitle">Сайт на обновлении</h1><p id="maintenanceText">Жасик ща работает над сайтом, загляните позже, но цветы всегда можно посмотреть</p><button id="openFlowers" type="button" autofocus>Посмотреть цветы</button></div></div>
-<canvas id="gl" aria-label="Интерактивные цветы. Проведите пальцем, чтобы повернуть, и сведите пальцы, чтобы изменить масштаб."></canvas>
+<body><div id="passwordLayer" class="modal-layer"><form id="passwordForm" class="modal-card" aria-labelledby="passwordTitle"><h2 id="passwordTitle">&#1044;&#1086;&#1073;&#1088;&#1086; &#1087;&#1086;&#1078;&#1072;&#1083;&#1086;&#1074;&#1072;&#1090;&#1100;</h2><label for="sitePassword">&#1042;&#1074;&#1077;&#1076;&#1080; &#1087;&#1072;&#1088;&#1086;&#1083;&#1100;</label><input id="sitePassword" type="password" autocomplete="current-password" required autofocus><button type="submit">&#1042;&#1086;&#1081;&#1090;&#1080;</button><p id="passwordError" class="error" role="alert"></p></form></div><nav class="flower-switch" aria-label="&#1042;&#1099;&#1073;&#1086;&#1088; &#1094;&#1074;&#1077;&#1090;&#1086;&#1074;"><button id="showLilies" type="button" aria-pressed="true">&#1051;&#1080;&#1083;&#1080;&#1080;</button><button id="showCallas" type="button" aria-pressed="false">&#1050;&#1072;&#1083;&#1083;&#1099;</button></nav><canvas id="gl" aria-label="Интерактивные цветы. Проведите пальцем, чтобы повернуть, и сведите пальцы, чтобы изменить масштаб."></canvas>
 <header class="top"><h1>Jajoooo</h1></header>
 
-<button class="drawer-toggle" id="drawerToggle" type="button" aria-controls="gardenPanel" aria-expanded="true" aria-label="Скрыть настройки" title="Скрыть настройки"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#302630"/><circle cx="15" cy="12" r="2" fill="#302630"/><circle cx="8" cy="18" r="2" fill="#302630"/></svg></button><section id="gardenPanel" class="garden" aria-label="Уход за цветами"><button id="gardenHandle" class="drag-handle" type="button" aria-label="Перетащить настройки"><span>Создай свой букет</span><span class="grip" aria-hidden="true">⠿</span></button><p>Немного заботы для твоих цветов.</p><div><span class="label">Цвет лепестков</span><div class="swatches" role="group" aria-label="Цвет лепестков"><button class="swatch" style="--swatch:#f6edef" data-color="original" aria-label="Слоновая кость" aria-pressed="true"></button><button class="swatch" style="--swatch:#f299b0" data-color="#f299b0" aria-label="Розовый" aria-pressed="false"></button><button class="swatch" style="--swatch:#bc9ae4" data-color="#bc9ae4" aria-label="Лавандовый" aria-pressed="false"></button><button class="swatch" style="--swatch:#f6c978" data-color="#f6c978" aria-label="Золотистый" aria-pressed="false"></button></div></div><div><label class="label" for="pot">Горшок</label><select id="pot"><option value="none">Без горшка</option><option value="terracotta">Терракотовый</option><option value="cream">Кремовый</option><option value="rose">Пыльная роза</option></select></div><button class="water" id="water">Полить цветы</button><p class="status" id="status" role="status" aria-live="polite"></p></section><div class="rain" aria-hidden="true"></div>
-<button id="wateringCan" class="watering-can" hidden aria-label="Лейка. Перетащите над цветами, чтобы полить. Нажмите для полива." title="Перетащи лейку над цветами"><canvas id="canArt" width="240" height="200" aria-hidden="true"></canvas></button><div class="modal-layer" id="welcomeLayer" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle"><h2 id="welcomeTitle">Для тебя </h2><p>Иногда бывают сложные дни и хочеца цветов, ну пусть это у тебя будут как виртуиальные цветы которые никогда не завянут и поднимут тебе настроение<br><br>Потом добавлю Калии в след раз</p><button id="welcomeClose" type="button">Далее </button></div></div><script>
-document.getElementById('openFlowers').addEventListener('click',()=>{document.getElementById('maintenanceLayer').hidden=true;document.getElementById('welcomeLayer').hidden=false;document.getElementById('welcomeClose').focus();});
+<button class="drawer-toggle" id="drawerToggle" type="button" aria-controls="gardenPanel" aria-expanded="true" aria-label="Скрыть настройки" title="Скрыть настройки"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2" fill="#302630"/><circle cx="15" cy="12" r="2" fill="#302630"/><circle cx="8" cy="18" r="2" fill="#302630"/></svg></button><section id="gardenPanel" class="garden" aria-label="Уход за цветами"><button id="gardenHandle" class="drag-handle" type="button" aria-label="Перетащить настройки"><span>Создай свой букет</span><span class="grip" aria-hidden="true">⠿</span></button><p>Немного заботы для твоих цветов.</p><div id="lilyColors"><span class="label">Цвет лепестков</span><div class="swatches" role="group" aria-label="Цвет лепестков"><button class="swatch" style="--swatch:#f6edef" data-color="original" aria-label="Слоновая кость" aria-pressed="true"></button><button class="swatch" style="--swatch:#f299b0" data-color="#f299b0" aria-label="Розовый" aria-pressed="false"></button><button class="swatch" style="--swatch:#bc9ae4" data-color="#bc9ae4" aria-label="Лавандовый" aria-pressed="false"></button><button class="swatch" style="--swatch:#f6c978" data-color="#f6c978" aria-label="Золотистый" aria-pressed="false"></button></div></div><div id="callaColors" hidden><span class="label">&#1062;&#1074;&#1077;&#1090; &#1082;&#1072;&#1083;&#1083;</span><div class="swatches" data-flower="calla" role="group" aria-label="&#1062;&#1074;&#1077;&#1090; &#1082;&#1072;&#1083;&#1083;"><button class="swatch" style="--swatch:#f6c52d" data-color="original" aria-label="&#1046;&#1105;&#1083;&#1090;&#1099;&#1081;" aria-pressed="true"></button><button class="swatch" style="--swatch:#fff5ee" data-color="#fff5ee" aria-label="&#1041;&#1077;&#1083;&#1099;&#1081;" aria-pressed="false"></button><button class="swatch" style="--swatch:#f299b0" data-color="#f299b0" aria-label="&#1056;&#1086;&#1079;&#1086;&#1074;&#1099;&#1081;" aria-pressed="false"></button><button class="swatch" style="--swatch:#bc9ae4" data-color="#bc9ae4" aria-label="&#1051;&#1072;&#1074;&#1072;&#1085;&#1076;&#1086;&#1074;&#1099;&#1081;" aria-pressed="false"></button></div></div><div><label class="label" for="pot">Горшок</label><select id="pot"><option value="none">Без горшка</option><option value="terracotta">Терракотовый</option><option value="cream">Кремовый</option><option value="rose">Пыльная роза</option></select></div><button class="water" id="water">Полить цветы</button><p class="status" id="status" role="status" aria-live="polite"></p></section><div class="rain" aria-hidden="true"></div>
+<button id="wateringCan" class="watering-can" hidden aria-label="Лейка. Перетащите над цветами, чтобы полить. Нажмите для полива." title="Перетащи лейку над цветами"><canvas id="canArt" width="240" height="200" aria-hidden="true"></canvas></button><div class="modal-layer" id="welcomeLayer" hidden><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle"><h2 id="welcomeTitle">Для тебя </h2><p>Желаю тебе хорошего дня &lt;3 =)</p><button id="welcomeClose" type="button">Далее </button></div></div><script>
+document.getElementById('passwordForm').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('sitePassword');if(input.value==='NadutiyeGubi150za1ml'){document.getElementById('passwordLayer').hidden=true;input.value='';document.getElementById('welcomeLayer').hidden=false;document.getElementById('welcomeClose').focus();}else{document.getElementById('passwordError').textContent='\u041d\u0435\u0432\u0435\u0440\u043d\u044b\u0439 \u043f\u0430\u0440\u043e\u043b\u044c';input.select();}});
 const garden=document.querySelector('.garden'),handle=document.getElementById('gardenHandle');let widgetDrag=null;function positionGarden(x,y){const maxX=Math.max(0,innerWidth-garden.offsetWidth),maxY=Math.max(0,innerHeight-garden.offsetHeight);garden.classList.add('dragged');garden.style.left=Math.max(0,Math.min(maxX,x))+'px';garden.style.top=Math.max(0,Math.min(maxY,y))+'px';}handle.addEventListener('pointerdown',e=>{e.preventDefault();const r=garden.getBoundingClientRect();widgetDrag={dx:e.clientX-r.left,dy:e.clientY-r.top};handle.setPointerCapture(e.pointerId)});handle.addEventListener('pointermove',e=>{if(widgetDrag)positionGarden(e.clientX-widgetDrag.dx,e.clientY-widgetDrag.dy)});function endWidgetDrag(){widgetDrag=null}handle.addEventListener('pointerup',endWidgetDrag);handle.addEventListener('pointercancel',endWidgetDrag);handle.addEventListener('keydown',e=>{const delta={ArrowLeft:[-15,0],ArrowRight:[15,0],ArrowUp:[0,-15],ArrowDown:[0,15]}[e.key];if(delta){e.preventDefault();const r=garden.getBoundingClientRect();positionGarden(r.left+delta[0],r.top+delta[1])}});addEventListener('resize',()=>{if(garden.classList.contains('dragged')){const r=garden.getBoundingClientRect();positionGarden(r.left,r.top)}});
 const drawerToggle=document.getElementById('drawerToggle');drawerToggle.addEventListener('click',()=>{const closing=!garden.classList.contains('is-closed');garden.classList.toggle('is-closed',closing);garden.inert=closing;drawerToggle.setAttribute('aria-expanded',String(!closing));const label=closing?'Открыть настройки':'Скрыть настройки';drawerToggle.setAttribute('aria-label',label);drawerToggle.title=label;});
 const welcomeLayer=document.getElementById('welcomeLayer');document.getElementById('welcomeClose').addEventListener('click',()=>{welcomeLayer.hidden=true;document.getElementById('water').focus();});
@@ -43,8 +42,8 @@ const norm = v => { const l = Math.hypot(v[0], v[1], v[2]) || 1; return [v[0] / 
 const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
 const LIGHT = norm([-0.35, 0.55, 0.78]);
 
-const PTS = [], HAIR = [], CONN = [], POT = [];
-const petalRanges = [];
+const PTS = [], HAIR = [], CONN = [], POT = [], CALLA_POT = [], CALLA_GLOW = [];
+const petalRanges = [], callaRanges = [];
 const surfSamples = [];               
 function put(arr, p, c, v, seed, flag) { arr.push(p[0], p[1], p[2], c[0], c[1], c[2], v[0], v[1], v[2], seed, flag); }
 
@@ -94,6 +93,7 @@ const C = {
 };
 
 function addPetal(fr, o, mode, nPts, nHair) {
+  nPts = Math.ceil(nPts * .5); nHair = Math.ceil(nHair * .6);
   const startPts = PTS.length, startHair = HAIR.length;
   const S = petalSurface(o);
   const spots = [];
@@ -235,6 +235,52 @@ function addStem(a, ctrl, b, rad) {
   }
 }
 
+// Broad, white-speckled calla leaves curve outward from the planter.
+function addCallaLeaf(origin, tip, width) {
+  const dx=tip[0]-origin[0], dy=tip[1]-origin[1], dz=tip[2]-origin[2];
+  const side=norm([-dy,dx,.16]);
+  for(let i=0;i<4500;i++){
+    const t=rand(), v=rnd(-1,1), blade=Math.pow(Math.sin(Math.PI*t),.8)*width;
+    const p=[origin[0]+dx*t+side[0]*blade*v,origin[1]+dy*t+side[1]*blade*v+.12*Math.sin(Math.PI*t),origin[2]+dz*t+side[2]*blade*v+.12*(1-v*v)*Math.sin(Math.PI*t)];
+    const speck=rand()<.055 && Math.abs(v)>.12, vein=Math.abs(v)<.035;
+    const shade=rnd(.68,1.14)*(1-.18*Math.abs(v));
+    const color=speck?[.70*shade,.81*shade,.61*shade]:vein?[.30*shade,.52*shade,.20*shade]:[.12*shade,.37*shade,.12*shade];
+    put(PTS,p,color,[0,0,0],rand(),0);
+  }
+}
+
+// Calla lilies use the same shaded points and rotation as the bouquet.
+function addCalla(center, axis, L, twisted = true) {
+  const fr = frame(center, axis), startPts = PTS.length, startHair = HAIR.length;
+  for (let i = 0; i < 12000; i++) {
+    const u = rand(), a = rnd(-Math.PI, Math.PI);
+    // A curled spathe opens from a narrow base to a softly pointed rim.
+    const r = L * (0.055 + 0.30 * Math.pow(u, 1.35));
+    // Twist the spathe around its axis, then roll one side of the lip outward and down.
+    const twist = a + (twisted ? .7 : .12) * u;
+    const curl = (twisted ? 1 : .15) * smooth(.68, 1, u), side = Math.pow(Math.max(0, Math.cos(a)), 2);
+    const flare = r + L * .17 * curl * side;
+    const bend = L * .23 * curl * curl;
+    const lip = L * curl * side * (.10 - .27 * curl);
+    const p = fr.pt([flare * Math.sin(twist) + bend, flare * Math.cos(twist), L * u + lip]);
+    const sh = rnd(.75, 1.08) * (0.83 + 0.17 * Math.cos(a - .8));
+    const c = mix3([.49,.62,.12], [1,.82,.16], smooth(0,.35,u)).map(v => Math.min(1,v*sh));
+    put(PTS,p,c,[0,0,0],rand(),0);
+    if (i % 14 === 0) surfSamples.push(p);
+    if (i % 19 === 0) {
+      const ray = fr.dir([rnd(-.012,.012),rnd(-.012,.012),rnd(.015,.05)]).map(x=>x*L);
+      const sparkle=rand(), base=c.map(x=>Math.min(1,x*1.12));
+      put(CALLA_GLOW,p,base,ray,sparkle,0);
+      put(CALLA_GLOW,p,[1,.96,.78],ray,sparkle,1);
+    }
+  }
+  callaRanges.push([startPts, PTS.length, startHair, HAIR.length]);
+  for (let i=0;i<1800;i++) {
+    const u=rand(), a=rnd(0,TAU), r=L*.025*Math.sqrt(rand());
+    put(PTS,fr.pt([r*Math.cos(a),r*Math.sin(a),L*(.24+.47*u)]),[.95,.68,.12],[0,0,0],rand(),0);
+  }
+}
+
 function buildScene() {
   const root = [0.12, -2.5, -0.35];
   const F = [
@@ -242,6 +288,31 @@ function buildScene() {
     { c: [0.52, 0.18, 0.28], a: [0.30, 0.02, 0.95], L: 1.2 },
     { c: [-0.60, -0.85, 0.12], a: [-0.42, -0.5, 0.75], L: 1.18 },
   ];
+  const callas = [
+    { c: [-1.08, 0.05, -0.5], a: [-0.28, 0.88, 0.38], L: 0.78 },
+    { c: [0.86, 0.62, -0.45], a: [0.32, 0.9, 0.3], L: 0.8 },
+    { c: [0.12, -0.75, 0.38], a: [0.05, 0.82, 0.58], L: 0.66, twisted: false },
+    { c: [-.45, .48, -.6], a: [-.18, .98, .10], L: .69, twisted: false },
+    { c: [.54, -.35, -.15], a: [.55, .82, .3], L: .71, twisted: true },
+    { c: [-.57, -.72, .12], a: [-.5, .82, .3], L: .63, twisted: false }
+  ];
+  for (const f of callas) {
+    addStem(f.c, [f.c[0]*.5, -1.3, f.c[2]], root, .027);
+    addCalla(f.c, f.a, f.L, f.twisted !== false);
+  }
+  addCallaLeaf([.10,-2.16,-.25],[-1.28,-.35,-.2],.30);
+  addCallaLeaf([.13,-2.18,-.25],[1.24,-.48,-.10],.31);
+  addCallaLeaf([.08,-2.12,-.38],[-.72,.64,-.62],.32);
+  addCallaLeaf([.18,-2.20,-.35],[.77,.48,-.65],.30);
+  addCallaLeaf([.10,-2.20,.0],[-1.02,-1.15,.2],.25);
+  addCallaLeaf([.18,-2.20,.0],[.99,-1.25,.25],.25);
+  addCallaLeaf([.11,-2.16,-.28],[-1.40,-.92,-.42],.24);
+  addCallaLeaf([.16,-2.17,-.30],[1.37,-.98,-.38],.25);
+  addCallaLeaf([.12,-2.19,-.30],[-.37,.84,-.8],.25);
+  addCallaLeaf([.13,-2.18,-.34],[.39,.73,-.78],.25);
+  addCallaLeaf([.08,-2.18,.08],[-.75,-1.30,.42],.21);
+  addCallaLeaf([.17,-2.18,.06],[.72,-1.20,.40],.22);
+  const callaPointEnd = PTS.length / 11;
   const wilt = { c: [0.78, -0.8, -0.1], a: [0.22, -0.95, 0.2], L: 0.95 };
   const bud = { c: [0.34, 1.2, -0.3], a: [0.25, 0.95, 0.15], L: 0.72 };
   for (const f of [...F, wilt, bud]) {
@@ -257,6 +328,7 @@ function buildScene() {
   addLily(wilt.c, wilt.a, wilt.L, { wilt: true, n: 9000 });
   for (const f of F) addLily(f.c, f.a, f.L);
 
+  window.callaPointEnd = callaPointEnd;
   const bins = new Map(), bh = 0.022;
   surfSamples.forEach((p, i) => { const k = Math.floor(p[1] / bh); if (!bins.has(k)) bins.set(k, []); bins.get(k).push(i); });
   let made = 0, guard = 0;
@@ -274,10 +346,18 @@ function buildScene() {
 }
 buildScene();
 // A point-cloud planter joins the same rotating scene as the flowers.
-for(let i=0;i<22000;i++){
+for(let i=0;i<12000;i++){
   const y=-2.35-rand()*.9, u=(-2.35-y)/.9, a=rand()*TAU;
   const rim=y> -2.46, radius=(.57-.13*u)+(rim?.05:0), shade=.58+.42*(.5+.5*Math.cos(a-1));
   put(POT,[.12+radius*Math.cos(a),y,-.35+radius*Math.sin(a)],[shade,shade,shade],[0,0,0],rand(),0);
+}
+// Rounded ceramic planter inspired by the calla reference.
+for(let i=0;i<14000;i++){
+  const u=rand(), a=rand()*TAU, y=-2.32-u*1.05;
+  const radius=.37+.27*Math.pow(Math.sin(Math.PI*u),.8)-.08*u;
+  const rim=u<.045, r=radius+(rim?.035:0);
+  const light=.48+.45*(.5+.5*Math.cos(a-1))+.12*Math.pow(Math.max(0,Math.cos(a-1)),18);
+  put(CALLA_POT,[.12+r*Math.cos(a),y,-.35+r*Math.sin(a)],[light*.92,light*.90,light*.88],[0,0,0],rand(),0);
 }
 const originalPts = new Float32Array(PTS), originalHair = new Float32Array(HAIR);
 
@@ -316,7 +396,7 @@ const loc = {}; for (const n of ['aPos', 'aCol', 'aVec', 'aSF']) loc[n] = gl.get
 const U = {}; for (const n of ['uR', 'uT', 'uF', 'uAsp', 'uPs', 'uAlpha', 'uBias', 'uHair']) U[n] = gl.getUniformLocation(prog, n);
 
 function buf(arr) { const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(arr), gl.STATIC_DRAW); return { b, n: arr.length / 11 }; }
-const B = { pts: buf(PTS), hair: buf(HAIR), conn: buf(CONN), pot: buf(POT) };
+const B = { pts: buf(PTS), hair: buf(HAIR), conn: buf(CONN), pot: buf(POT), callaPot: buf(CALLA_POT), callaGlow: buf(CALLA_GLOW) };
 function bind(o) {
   gl.bindBuffer(gl.ARRAY_BUFFER, o.b); const S = 44;
   gl.enableVertexAttribArray(loc.aPos); gl.vertexAttribPointer(loc.aPos, 3, gl.FLOAT, false, S, 0);
@@ -327,24 +407,27 @@ function bind(o) {
 
 let W, H, DPR;
 function resize() {
-  DPR = Math.min(window.devicePixelRatio || 1, 2);
+  DPR = Math.min(window.devicePixelRatio || 1, 1.5);
   W = innerWidth; H = innerHeight; cv.width = W * DPR; cv.height = H * DPR;
   gl.viewport(0, 0, cv.width, cv.height);
 }
 addEventListener('resize', resize); resize();
 
-let rotationY = 0, rotationX = 0, zoom = 1, paused = false, t = 0, last = performance.now(), potColor = null;
-function recolor(hex){
+let rotationY = 0, rotationX = 0, zoom = 1, paused = false, t = 0, last = performance.now(), potColor = null, showingCallas = false, potChosen = false;
+const showLilies=document.getElementById('showLilies'), showCallas=document.getElementById('showCallas');
+function selectFlowers(callas){showingCallas=callas;if(!potChosen)document.getElementById('pot').value=callas?'cream':'none';document.getElementById('callaColors').hidden=!callas;document.getElementById('lilyColors').hidden=callas;showLilies.setAttribute('aria-pressed',String(!callas));showCallas.setAttribute('aria-pressed',String(callas));rotationX=0;rotationY=0;zoom=1;}
+showLilies.addEventListener('click',()=>selectFlowers(false));showCallas.addEventListener('click',()=>selectFlowers(true));
+function recolor(hex, ranges=petalRanges){
   const rgb=hex==='original'?null:[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255);
-  for(const [ps,pe,hs,he] of petalRanges){
+  for(const [ps,pe,hs,he] of ranges){
     for(const [arr,original,start,end] of [[PTS,originalPts,ps,pe],[HAIR,originalHair,hs,he]]){
-      for(let i=start;i<end;i+=11){ const light=(original[i+3]+original[i+4]+original[i+5])/3; for(let c=0;c<3;c++) arr[i+3+c]=rgb ? Math.min(1,original[i+3+c]*(0.35+0.65*rgb[c])) : original[i+3+c]; }
+      for(let i=start;i<end;i+=11){ const light=(original[i+3]+original[i+4]+original[i+5])/3; for(let c=0;c<3;c++) arr[i+3+c]=rgb ? Math.min(1,ranges===callaRanges ? (hex==='#fff5ee' ? (0.50 + light*.72)*rgb[c] : light*1.35*rgb[c]) : original[i+3+c]*(0.35+0.65*rgb[c])) : original[i+3+c]; }
     }
   }
   for(const [arr,buffer] of [[PTS,B.pts],[HAIR,B.hair]]){gl.bindBuffer(gl.ARRAY_BUFFER,buffer.b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(arr),gl.STATIC_DRAW);}
 }
-document.querySelectorAll('.swatch').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.swatch').forEach(b=>b.setAttribute('aria-pressed','false'));button.setAttribute('aria-pressed','true');recolor(button.dataset.color);}));
-document.getElementById('pot').addEventListener('change',e=>{potColor=({terracotta:[.75,.39,.28],cream:[.91,.84,.72],rose:[.72,.44,.49]})[e.target.value]||null;if(potColor){for(let i=0;i<POT.length;i+=11){const shade=POT[i+3] / (POT[i+4] || 1);/* colors are recalculated from geometry below */ const a=Math.atan2(POT[i+2]+.35,POT[i]-.12);const light=.58+.42*(.5+.5*Math.cos(a-1));for(let c=0;c<3;c++)POT[i+3+c]=light*potColor[c];}gl.bindBuffer(gl.ARRAY_BUFFER,B.pot.b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(POT),gl.STATIC_DRAW);}});
+document.querySelectorAll('.swatches').forEach(group=>group.querySelectorAll('.swatch').forEach(button=>button.addEventListener('click',()=>{group.querySelectorAll('.swatch').forEach(b=>b.setAttribute('aria-pressed','false'));button.setAttribute('aria-pressed','true');recolor(button.dataset.color,group.dataset.flower==='calla'?callaRanges:petalRanges);})));
+document.getElementById('pot').addEventListener('change',e=>{potChosen=true;potColor=({terracotta:[.75,.39,.28],cream:[.91,.84,.72],rose:[.72,.44,.49]})[e.target.value]||null;if(potColor){for(let i=0;i<POT.length;i+=11){const shade=POT[i+3] / (POT[i+4] || 1);/* colors are recalculated from geometry below */ const a=Math.atan2(POT[i+2]+.35,POT[i]-.12);const light=.58+.42*(.5+.5*Math.cos(a-1));for(let c=0;c<3;c++)POT[i+3+c]=light*potColor[c];}gl.bindBuffer(gl.ARRAY_BUFFER,B.pot.b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(POT),gl.STATIC_DRAW);for(let i=0;i<CALLA_POT.length;i+=11){const a=Math.atan2(CALLA_POT[i+2]+.35,CALLA_POT[i]-.12);const light=.48+.45*(.5+.5*Math.cos(a-1))+.12*Math.pow(Math.max(0,Math.cos(a-1)),18);for(let c=0;c<3;c++)CALLA_POT[i+3+c]=light*potColor[c];}gl.bindBuffer(gl.ARRAY_BUFFER,B.callaPot.b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(CALLA_POT),gl.STATIC_DRAW);}});
 const can=document.getElementById('wateringCan'), waterButton=document.getElementById('water'), status=document.getElementById('status');let canActive=false, wateringInterval=null, lastCanDrag=0, statusTimer;
 function makeDrops(){const box=can.getBoundingClientRect();for(let i=0;i<3;i++){const drop=document.createElement('i');drop.className='water-drop';drop.style.left=(box.left+box.width*.08+Math.random()*14)+'px';drop.style.top=(box.top+box.height*.38+Math.random()*10)+'px';document.body.appendChild(drop);setTimeout(()=>drop.remove(),1000);}status.textContent='Цветам приятно ';clearTimeout(statusTimer);statusTimer=setTimeout(()=>status.textContent='',3000);}
 waterButton.addEventListener('click',()=>{canActive=!canActive;can.hidden=!canActive;waterButton.textContent=canActive?'Убрать лейку':'Взять лейку';status.textContent=canActive?'Перетащи лейку к цветам':'';if(!canActive){clearInterval(wateringInterval);wateringInterval=null;}});
@@ -368,22 +451,23 @@ function frameLoop(now) {
   gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL);
   gl.uniformMatrix3fv(U.uR, false, R);
   gl.uniform1f(U.uT, t); gl.uniform1f(U.uAsp, asp);
-  gl.uniform1f(U.uF, Math.min(6 / 2.0, 6 * asp / 1.8) * zoom * (potColor ? 0.82 : 1));
+  gl.uniform1f(U.uF, Math.min(6 / 2.0, 6 * asp / 1.8) * zoom * ((potColor || (showingCallas && !potChosen)) ? 0.82 : 1));
   gl.uniform1f(U.uPs, Math.max(1.6, Math.min(cv.height, cv.width * 1.2) / 900 * 2.5));
   gl.uniform1f(U.uHair, 1.0 + 0.45 * Math.sin(t * 0.55));
 
   gl.disable(gl.BLEND); gl.depthMask(true);
   gl.uniform1f(U.uAlpha, 1); gl.uniform1f(U.uBias, 0);
-  bind(B.pts); gl.drawArrays(gl.POINTS, 0, B.pts.n);
-  if(potColor){bind(B.pot);gl.drawArrays(gl.POINTS,0,B.pot.n);}
+  bind(B.pts); gl.drawArrays(gl.POINTS, showingCallas ? 0 : window.callaPointEnd, showingCallas ? window.callaPointEnd : B.pts.n - window.callaPointEnd);
+  if(potColor || (showingCallas && !potChosen)){const pot=showingCallas?B.callaPot:B.pot;bind(pot);gl.drawArrays(gl.POINTS,0,pot.n);}
 
   gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); gl.depthMask(false);
   gl.uniform1f(U.uAlpha, 0.2);
-  bind(B.conn); gl.drawArrays(gl.LINES, 0, B.conn.n);
+  if(!showingCallas){bind(B.conn); gl.drawArrays(gl.LINES, 0, B.conn.n);}
   gl.uniform1f(U.uAlpha, 0.7); gl.uniform1f(U.uBias, 0.004);
-  bind(B.hair); gl.drawArrays(gl.LINES, 0, B.hair.n);
+  if(showingCallas){bind(B.callaGlow);gl.drawArrays(gl.LINES,0,B.callaGlow.n);}else{bind(B.hair);gl.drawArrays(gl.LINES,0,B.hair.n);}
   requestAnimationFrame(frameLoop);
 }
+selectFlowers(true);
 requestAnimationFrame(frameLoop);
 </script>
 </body>
